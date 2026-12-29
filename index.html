@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="IA DIGITAL STUDIO — creative digital services for modern brands.">
+<title>IA DIGITAL STUDIO</title>
+<style>
+:root{--bg:#080b12;--panel:#111827;--blue:#278cff;--silver:#c5cedb;--muted:#9aa7b8;--white:#f7f9fc}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#10284a 0,transparent 34%),var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif;line-height:1.6}
+header{display:flex;align-items:center;justify-content:space-between;padding:20px max(6%,calc((100% - 1120px)/2));border-bottom:1px solid #ffffff18;gap:16px;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:2px}.brand span{color:var(--blue)}nav{display:flex;gap:20px;flex-wrap:wrap}a{color:var(--silver);text-decoration:none}a:hover{color:#fff}
+select{background:#111827;color:#fff;border:1px solid #34445a;border-radius:8px;padding:8px}
+main{max-width:1120px;margin:auto;padding:70px 24px}.hero{min-height:440px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.eyebrow{color:var(--blue);font-weight:700;letter-spacing:3px;text-transform:uppercase;font-size:13px}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.05;margin:16px 0;max-width:850px}h1 em{font-style:normal;color:var(--blue)}
+p{color:var(--muted);max-width:680px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-block;padding:12px 20px;border-radius:9px;background:var(--blue);color:#fff;font-weight:700;border:1px solid var(--blue)}
+.btn.secondary{background:transparent;border-color:#52647b;color:var(--silver)}
+section{padding:48px 0;border-top:1px solid #ffffff18}.section-title{font-size:32px;margin:0 0 20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:linear-gradient(145deg,#141e2e,#0d1420);border:1px solid #ffffff18;border-radius:16px;padding:22px}
+.card h3{margin:0 0 8px}.card p{margin:0}.tag{color:var(--blue);font-size:12px;font-weight:700;letter-spacing:1px}
+form{display:grid;gap:12px;max-width:620px}input,textarea{width:100%;padding:13px;border-radius:9px;border:1px solid #34445a;background:#0d1420;color:#fff;font:inherit}textarea{min-height:120px}
+footer{border-top:1px solid #ffffff18;padding:28px 24px;text-align:center;color:var(--muted)}
+@media(max-width:650px){header{padding:16px 20px}nav{gap:12px;font-size:14px}main{padding:44px 20px}.hero{min-height:380px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">IA <span>DIGITAL</span> STUDIO</div>
+  <nav><a href="#services" data-en="Services" data-ar="الخدمات" data-fr="Services">Services</a><a href="#work" data-en="Portfolio" data-ar="أعمالنا" data-fr="Portfolio">Portfolio</a><a href="#contact" data-en="Contact" data-ar="تواصل معنا" data-fr="Contact">Contact</a></nav>
+  <select id="language" aria-label="Language"><option value="en">English</option><option value="ar">العربية</option><option value="fr">Français</option></select>
+</header>
+<main>
+  <div class="hero">
+    <div class="eyebrow" data-en="Creative digital partner" data-ar="شريكك الرقمي الإبداعي" data-fr="Votre partenaire numérique créatif">Creative digital partner</div>
+    <h1 data-en="We build your brand’s <em>digital future.</em>" data-ar="نبني <em>المستقبل الرقمي</em> لعلامتك." data-fr="Nous construisons l’<em>avenir numérique</em> de votre marque.">We build your brand’s <em>digital future.</em></h1>
+    <p data-en="Strategy, design and digital experiences that help businesses communicate clearly and grow with confidence." data-ar="استراتيجية وتصميم وتجارب رقمية تساعد الشركات على التواصل بوضوح والنمو بثقة." data-fr="Stratégie, design et expériences numériques pour aider les entreprises à communiquer clairement et à se développer.">Strategy, design and digital experiences that help businesses communicate clearly and grow with confidence.</p>
+    <div class="actions"><a class="btn" href="#contact" data-en="Start a project" data-ar="ابدأ مشروعك" data-fr="Démarrer un projet">Start a project</a><a class="btn secondary" href="#services" data-en="Explore services" data-ar="اكتشف الخدمات" data-fr="Découvrir les services">Explore services</a></div>
+  </div>
+  <section id="services">
+    <div class="tag">WHAT WE DO</div><h2 class="section-title" data-en="Our services" data-ar="خدماتنا" data-fr="Nos services">Our services</h2>
+    <div class="cards">
+      <article class="card"><div class="tag">01</div><h3 data-en="Brand identity" data-ar="الهوية البصرية" data-fr="Identité de marque">Brand identity</h3><p data-en="Memorable visual systems, logos and brand guidelines." data-ar="شعارات وأنظمة بصرية وإرشادات متناسقة لهوية مميزة." data-fr="Logos, univers visuels et guides de marque cohérents.">Memorable visual systems, logos and brand guidelines.</p></article>
+      <article class="card"><div class="tag">02</div><h3 data-en="Web design" data-ar="تصميم المواقع" data-fr="Design web">Web design</h3><p data-en="Modern, responsive websites designed around your goals." data-ar="مواقع عصرية ومتجاوبة مصممة وفق أهدافك." data-fr="Sites modernes et adaptatifs conçus selon vos objectifs.">Modern, responsive websites designed around your goals.</p></article>
+      <article class="card"><div class="tag">03</div><h3 data-en="Social media design" data-ar="تصميم محتوى التواصل" data-fr="Design pour réseaux sociaux">Social media design</h3><p data-en="Consistent social content that gives your brand a clear voice." data-ar="محتوى متناسق يمنح علامتك حضورًا واضحًا." data-fr="Des contenus cohérents qui donnent une voix claire à votre marque.">Consistent social content that gives your brand a clear voice.</p></article>
+      <article class="card"><div class="tag">04</div><h3 data-en="AI creative content" data-ar="محتوى إبداعي بالذكاء الاصطناعي" data-fr="Contenu créatif avec IA">AI creative content</h3><p data-en="Creative concepts and visual content supported by AI tools." data-ar="أفكار إبداعية ومحتوى بصري بمساعدة أدوات الذكاء الاصطناعي." data-fr="Concepts créatifs et contenus visuels assistés par l’IA.">Creative concepts and visual content supported by AI tools.</p></article>
+    </div>
+  </section>
+  <section id="work"><div class="tag">SELECTED WORK</div><h2 class="section-title" data-en="Portfolio" data-ar="معرض الأعمال" data-fr="Portfolio">Portfolio</h2><p data-en="Our project showcase is being prepared. Check back soon to discover selected brand, web and social media projects." data-ar="نعمل حاليًا على تجهيز معرض أعمالنا. عُد قريبًا لاكتشاف مشاريع الهوية والمواقع ومحتوى التواصل." data-fr="Notre portfolio est en préparation. Revenez bientôt pour découvrir nos projets de marque, web et réseaux sociaux.">Our project showcase is being prepared. Check back soon to discover selected brand, web and social media projects.</p></section>
+  <section id="contact"><div class="tag">LET’S TALK</div><h2 class="section-title" data-en="Tell us about your project" data-ar="أخبرنا عن مشروعك" data-fr="Parlez-nous de votre projet">Tell us about your project</h2>
+    <p data-en="This starter form opens your email app with your project details. Add your official business email before publishing." data-ar="هذا النموذج يفتح تطبيق البريد برسالة تتضمن تفاصيل مشروعك. أضف بريد الشركة الرسمي قبل النشر." data-fr="Ce formulaire ouvre votre application e-mail avec les détails du projet. Ajoutez l’adresse e-mail officielle avant publication.">This starter form opens your email app with your project details. Add your official business email before publishing.</p>
+    <form id="contactForm"><input id="name" required placeholder="Your name" aria-label="Your name"><input id="email" type="email" required placeholder="Email address" aria-label="Email address"><textarea id="message" required placeholder="Tell us what you need" aria-label="Project details"></textarea><button class="btn" type="submit" data-en="Prepare email" data-ar="تجهيز الرسالة" data-fr="Préparer l’e-mail">Prepare email</button></form>
+  </section>
+</main>
+<footer>© <span id="year"></span> IA DIGITAL STUDIO · <span data-en="Think digitally. Create boldly." data-ar="فكّر رقميًا. أبدع بثقة." data-fr="Pensez numérique. Créez avec audace.">Think digitally. Create boldly.</span></footer>
+<script>
+const lang=document.getElementById('language');
+function setLang(v){document.documentElement.lang=v;document.documentElement.dir=v==='ar'?'rtl':'ltr';document.querySelectorAll('[data-'+v+']').forEach(el=>{el.innerHTML=el.getAttribute('data-'+v)});document.getElementById('name').placeholder=v==='ar'?'اسمك':v==='fr'?'Votre nom':'Your name';document.getElementById('email').placeholder=v==='ar'?'بريدك الإلكتروني':v==='fr'?'Adresse e-mail':'Email address';document.getElementById('message').placeholder=v==='ar'?'أخبرنا بما تحتاجه':v==='fr'?'Décrivez votre besoin':'Tell us what you need';}
+lang.addEventListener('change',e=>setLang(e.target.value));document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();const subject=encodeURIComponent('IA DIGITAL STUDIO — Project request');const body=encodeURIComponent('Name: '+name.value+'\nEmail: '+email.value+'\n\nProject: '+message.value);window.location.href='mailto:YOUR-EMAIL@example.com?subject='+subject+'&body='+body;});
+</script>
+</body></html>
